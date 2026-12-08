@@ -23,7 +23,7 @@
 Google Colab (T4 GPU), edge deployment (GDPR-compliant, local inference)
 
 ### 💼 What Makes Me Different
-I am a Data Scientist / AI-ML Engineer leveraging 15+ years of experience designing data-intensive intelligent systems for high-stakes environments. I combine the technical rigor of a quantitative risk modeling veteran with the creative drive of a product builder to engineer AI solutions that are as reliable and trustworthy as they are innovative.
+I am a Data Scientist / AI-ML Engineer leveraging 15+ years of experience designing data-intensive intelligent systems for high-stakes environments. I combine the technical rigor of a quantitative risk modeling veteran with the creative drive of a product builder, to engineer AI solutions that are as reliable and trustworthy as they are innovative.
 
 I combine deep technical ability with the leadership experience to guide teams, manage cross-functional stakeholders, and translate complex technical concepts for C-suite executives. I am uniquely positioned to architect and build AI products that are not just powerful, but intuitive, commercially viable, and safe.
 
