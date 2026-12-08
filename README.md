@@ -38,7 +38,7 @@ I combine deep technical ability with the leadership experience to guide teams, 
 - **[Anomaly Detection](https://github.com/aydiny/predictive-maintenance-anomaly-detection)** - One-class SVM for monitoring a ship's engine to develop an early failure detection system
 
 ### 🎯 What I'm Looking For
-A forward-thinking team in FinTech, HealthTech, or Enterprise AI to architect and ship the next generation of reliable, intelligent AI products.
+A forward-thinking team in Tech, FinTech, HealthTech, or Enterprise AI to architect and ship the next generation of reliable, intelligent AI products.
 
 ### ⚡ Personal Interests
 Visual arts and industrial design enthusiast, an amateur DIY'er , :tennis: tennis player/fan . Music, novels and movies are essentials of life for me.
